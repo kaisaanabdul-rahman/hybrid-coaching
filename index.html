@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hybrid Coaching with Kaisaan — Personalized Training</title>
-  <meta name="description" content="Personalized Hybrid Coaching from Kaisaan. An 8-week start, a 12-week training block, or limited 1-on-1 — the Hybrid Arena standard without joining a community." />
+  <meta name="description" content="Personalized Hybrid Coaching from Kaisaan. An 8-week start, 12-week online coaching, or 12-week in-person private training in Raleigh, NC — the Hybrid Arena standard without joining a community." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
@@ -62,6 +62,10 @@
       transition: transform .15s ease, background .15s ease;
     }
     .btn:hover { background: var(--gold-2); transform: translateY(-1px); }
+    button.btn {
+      border: 0; cursor: pointer; font: inherit; font-weight: 700;
+    }
+    button.btn-ghost { border: 1px solid rgba(78,194,255,.35); }
     .btn-ghost {
       background: transparent; color: var(--text);
       border: 1px solid rgba(78,194,255,.35);
@@ -368,8 +372,8 @@
           <p>The 12-week program is the workhorse — weekly reviews, real progression, and nutrition guardrails until the habit sticks.</p>
         </article>
         <article class="card">
-          <h3>Go 1-on-1 when it matters</h3>
-          <p>Limited spots for athletes who want live coaching, faster adjustments, and a reserved line to Kaisaan.</p>
+          <h3>Train in person in Raleigh</h3>
+          <p>The 12-week in-person program is one private session a week in Raleigh, NC, with a plan built around your goals and coaching on form and progress.</p>
         </article>
       </div>
     </div>
@@ -424,9 +428,9 @@
         </article>
         <article class="price-card featured">
           <span class="badge">Best for accountability</span>
-          <p class="section-kicker">Core</p>
-          <h3>12-Week Training</h3>
-          <p class="price">$447</p>
+          <p class="section-kicker">Online 1:1</p>
+          <h3>12-Week Online Coaching</h3>
+          <p class="price">$447 <span>for 12 weeks</span></p>
           <p class="blurb">A full training block with weekly coaching so the plan changes with you — not a PDF you abandon.</p>
           <ul class="includes">
             <li>12-week training program</li>
@@ -438,18 +442,17 @@
           <p class="fine">Best if you want accountability for a full 3 months.</p>
         </article>
         <article class="price-card">
-          <p class="section-kicker">Limited</p>
-          <h3>1-on-1 Training</h3>
-          <p class="price">$397 <span>/ mo</span></p>
-          <p class="blurb">Live coaching and a reserved spot. Apply — seats stay capped so the work stays personal.</p>
+          <p class="section-kicker">In person</p>
+          <h3>12-Week In-Person Private Training</h3>
+          <p class="price">$1,200 <span>for 12 weeks</span></p>
+          <p class="blurb">One private session a week in Raleigh, NC. A 12-week plan built around your goals.</p>
           <ul class="includes">
-            <li>Custom programming</li>
-            <li>Live sessions or same-week changes</li>
-            <li>Priority form review</li>
-            <li>Direct coach access</li>
+            <li>Weekly 1-on-1 session in Raleigh, NC</li>
+            <li>12-week plan built around your goals</li>
+            <li>Coaching on form and progress</li>
           </ul>
-          <a class="btn btn-ghost" id="btn-1on1" href="https://calendly.com/itsjustkaisaan/intro-call" target="_blank" rel="noopener" style="width:100%">Apply for a spot</a>
-          <p class="fine">Book an intro call. Online or in-person in Raleigh when available.</p>
+          <button type="button" class="btn btn-ghost" id="btn-inperson" style="width:100%">Apply for in-person</button>
+          <p class="fine">Raleigh, NC only. One in-person session a week for 12 weeks.</p>
         </article>
       </div>
     </div>
@@ -464,7 +467,7 @@
       </details>
       <details>
         <summary>Which program should I pick?</summary>
-        <p>New to lifting or coming back: start with 8 weeks. Already training and want weekly feedback: take 12 weeks. You want live sessions and a reserved spot: book an intro call for 1-on-1.</p>
+        <p>New to lifting or coming back: start with 8 weeks. Already training and want weekly online 1:1 feedback: take 12-week online coaching. You want a weekly private session in Raleigh: apply for 12-week in-person private training.</p>
       </details>
       <details>
         <summary>Do I have to join Hybrid Arena?</summary>
@@ -472,7 +475,7 @@
       </details>
       <details>
         <summary>Is this in-person or online?</summary>
-        <p>8-week and 12-week run online. 1-on-1 can be online or in person in Raleigh, depending on availability.</p>
+        <p>8-week beginner and 12-week online coaching run online. 12-week in-person private training is in Raleigh, NC only.</p>
       </details>
       <details>
         <summary>What if I only have a home gym?</summary>
@@ -484,7 +487,7 @@
       </details>
       <details>
         <summary>Refunds / pauses</summary>
-        <p>Message within 7 days of purchase if something’s off and we’ll make it right case by case. Pausing mid-block is handled individually on the 12-week and 1-on-1 programs.</p>
+        <p>Message within 7 days of purchase if something’s off and we’ll make it right case by case. Pausing mid-block is handled individually on the 12-week online and in-person programs.</p>
       </details>
     </div>
   </section>
@@ -507,15 +510,15 @@
     <button type="button" class="hc-lead-close" data-hc-lead-close aria-label="Close">&times;</button>
 
     <div id="hc-lead-success" class="hc-lead-success" aria-live="polite">
-      <p class="hc-lead-kicker">Got it</p>
-      <h2>You’re on the list.</h2>
-      <p class="hc-lead-sub">Kaisaan will follow up. Watch for the latest Hybrid trainings and coaching updates.</p>
+      <p class="hc-lead-kicker" id="hc-lead-success-kicker">Got it</p>
+      <h2 id="hc-lead-success-title">You’re on the list.</h2>
+      <p class="hc-lead-sub" id="hc-lead-success-sub">Kaisaan will follow up. Watch for the latest Hybrid trainings and coaching updates.</p>
     </div>
 
     <form id="hc-lead-form" class="hc-lead-form" action="https://formsubmit.co/ajax/kaisaanabdul@gmail.com" method="POST">
-      <p class="hc-lead-kicker">Hybrid updates</p>
+      <p class="hc-lead-kicker" id="hc-lead-kicker">Hybrid updates</p>
       <h2 id="hc-lead-title">Stay up to date with Hybrid</h2>
-      <p class="hc-lead-sub">Get the latest trainings and coaching updates — drop your info below.</p>
+      <p class="hc-lead-sub" id="hc-lead-sub">Get the latest trainings and coaching updates — drop your info below.</p>
 
       <p id="hc-lead-error" class="hc-lead-error" role="alert"></p>
 
@@ -532,13 +535,14 @@
         <input id="hc-lead-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(555) 000-0000" />
       </div>
 
-      <input type="hidden" name="_subject" value="Hybrid Coaching lead — landing popup" />
+      <input type="hidden" name="package" id="hc-lead-package" value="" />
+      <input type="hidden" name="_subject" id="hc-lead-subject" value="Hybrid Coaching lead — landing popup" />
       <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="_template" value="table" />
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
 
       <button type="submit" class="hc-lead-submit" id="hc-lead-submit">Send my info</button>
-      <p class="hc-lead-fine">We only use this to reply about Hybrid Coaching.</p>
+      <p class="hc-lead-fine" id="hc-lead-fine">We only use this to reply about Hybrid Coaching.</p>
     </form>
   </div>
 </div>
@@ -559,6 +563,45 @@
   var errorEl = document.getElementById("hc-lead-error");
   var submitBtn = document.getElementById("hc-lead-submit");
   var closeBtns = overlay.querySelectorAll("[data-hc-lead-close]");
+  var inPersonBtn = document.getElementById("btn-inperson");
+  var packageInput = document.getElementById("hc-lead-package");
+  var subjectInput = document.getElementById("hc-lead-subject");
+  var kickerEl = document.getElementById("hc-lead-kicker");
+  var titleEl = document.getElementById("hc-lead-title");
+  var subEl = document.getElementById("hc-lead-sub");
+  var fineEl = document.getElementById("hc-lead-fine");
+  var successKickerEl = document.getElementById("hc-lead-success-kicker");
+  var successTitleEl = document.getElementById("hc-lead-success-title");
+  var successSubEl = document.getElementById("hc-lead-success-sub");
+  var currentMode = "lead";
+  var IN_PERSON_PACKAGE = "12-Week In-Person Private Training";
+
+  var COPY = {
+    lead: {
+      kicker: "Hybrid updates",
+      title: "Stay up to date with Hybrid",
+      sub: "Get the latest trainings and coaching updates — drop your info below.",
+      submit: "Send my info",
+      fine: "We only use this to reply about Hybrid Coaching.",
+      successKicker: "Got it",
+      successTitle: "You’re on the list.",
+      successSub: "Kaisaan will follow up. Watch for the latest Hybrid trainings and coaching updates.",
+      packageValue: "",
+      subject: "Hybrid Coaching lead — landing popup"
+    },
+    inperson: {
+      kicker: "In-person training",
+      title: "Apply for in-person training",
+      sub: "12-week private training in Raleigh, NC. Drop your info and Kaisaan will follow up.",
+      submit: "Send my info",
+      fine: "Raleigh, NC only. One in-person session a week for 12 weeks.",
+      successKicker: "Got it",
+      successTitle: "Application sent.",
+      successSub: "Kaisaan will follow up about 12-week in-person private training in Raleigh.",
+      packageValue: IN_PERSON_PACKAGE,
+      subject: "Hybrid Coaching — 12-Week In-Person Private Training"
+    }
+  };
 
   function alreadyDone() {
     try {
@@ -574,8 +617,42 @@
     } catch (e) { /* private mode */ }
   }
 
-  function openModal() {
-    if (alreadyDone()) return;
+  function setMode(mode) {
+    currentMode = mode === "inperson" ? "inperson" : "lead";
+    var copy = COPY[currentMode];
+    if (kickerEl) kickerEl.textContent = copy.kicker;
+    if (titleEl) titleEl.textContent = copy.title;
+    if (subEl) subEl.textContent = copy.sub;
+    if (fineEl) fineEl.textContent = copy.fine;
+    if (successKickerEl) successKickerEl.textContent = copy.successKicker;
+    if (successTitleEl) successTitleEl.textContent = copy.successTitle;
+    if (successSubEl) successSubEl.textContent = copy.successSub;
+    if (packageInput) packageInput.value = copy.packageValue;
+    if (subjectInput) subjectInput.value = copy.subject;
+    if (submitBtn) submitBtn.textContent = copy.submit;
+  }
+
+  function resetFormView() {
+    if (form) {
+      form.classList.remove("is-hidden");
+      form.reset();
+    }
+    if (success) success.classList.remove("is-visible");
+    if (errorEl) {
+      errorEl.classList.remove("is-visible");
+      errorEl.textContent = "";
+    }
+    if (submitBtn) {
+      submitBtn.disabled = false;
+    }
+    setMode(currentMode);
+  }
+
+  function openModal(options) {
+    var opts = options || {};
+    if (!opts.force && alreadyDone()) return;
+    setMode(opts.mode || "lead");
+    if (opts.force) resetFormView();
     overlay.classList.add("is-open");
     overlay.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
@@ -615,9 +692,12 @@
       }
 
       var data = new FormData(form);
-      data.append("_subject", "Hybrid Coaching lead — landing popup");
-      data.append("_captcha", "false");
-      data.append("_template", "table");
+      data.set("_subject", (subjectInput && subjectInput.value) || COPY[currentMode].subject);
+      data.set("_captcha", "false");
+      data.set("_template", "table");
+      if (currentMode === "inperson") {
+        data.set("package", IN_PERSON_PACKAGE);
+      }
 
       if (submitBtn) {
         submitBtn.disabled = true;
@@ -652,9 +732,15 @@
     });
   }
 
+  if (inPersonBtn) {
+    inPersonBtn.addEventListener("click", function () {
+      openModal({ force: true, mode: "inperson" });
+    });
+  }
+
   // On-load popup (blocks scroll until dismiss/submit)
   if (!alreadyDone()) {
-    setTimeout(openModal, DELAY_MS);
+    setTimeout(function () { openModal({ mode: "lead" }); }, DELAY_MS);
   }
 
   window.HCLeadPopup = { open: openModal, close: closeModal, dismiss: dismiss };
